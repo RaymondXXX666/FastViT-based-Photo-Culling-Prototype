@@ -93,4 +93,25 @@ These results show that the threshold-based workflow behaves like a practical cu
 
 ![alt text](image.png)
 ![alt text](image-1.png)
+<<<<<<< HEAD
 <img width="719" height="902" alt="image" src="https://github.com/user-attachments/assets/94fb1143-de01-4677-b5e6-a715814646eb" />
+=======
+![alt text](image-2.png)
+
+
+## CoreML Export and Verification
+
+The fine-tuned PyTorch model was exported to CoreML as an `.mlpackage` for future iOS on-device inference.
+
+The exported CoreML model was verified against the original PyTorch checkpoint on 90 sample images from three folders: sharp, motion-blurred, and defocused-blurred.
+
+Verification results:
+
+| Folder | Samples | Mean Sharp Probability Difference | Max Sharp Probability Difference | Decision Match Rate |
+|---|---:|---:|---:|---:|
+| Sharp | 30 | 0.0099 | 0.0398 | 30 / 30 |
+| Motion-blurred | 30 | 0.0181 | 0.0955 | 30 / 30 |
+| Defocused-blurred | 30 | 0.0130 | 0.0605 | 30 / 30 |
+| Overall | 90 | 0.0137 | 0.0955 | 90 / 90 |
+
+Although the CoreML probabilities are not bit-identical to PyTorch due to numerical precision and backend implementation differences, the final KEEP / REJECT / REVIEW decisions matched on all tested samples. This confirms that the exported CoreML model is suitable for the next stage of iOS integration.
