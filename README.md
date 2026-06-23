@@ -115,3 +115,9 @@ Verification results:
 | Overall | 90 | 0.0137 | 0.0955 | 90 / 90 |
 
 Although the CoreML probabilities are not bit-identical to PyTorch due to numerical precision and backend implementation differences, the final KEEP / REJECT / REVIEW decisions matched on all tested samples. This confirms that the exported CoreML model is suitable for the next stage of iOS integration.
+
+## CoreML Demo
+
+<img width="406" height="873" alt="image" src="https://github.com/user-attachments/assets/c307fcce-32d4-4099-9b72-671ea08b9e7c" />
+<img width="822" height="1758" alt="phone_reject" src="https://github.com/user-attachments/assets/ba4b6753-2e4f-453e-93e0-f675da72f92e" />
+<img width="804" height="1742" alt="phone" src="https://github.com/user-attachments/assets/369a4575-6339-4a26-a3b5-e1efe1cf11ad" />
