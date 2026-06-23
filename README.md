@@ -93,4 +93,4 @@ These results show that the threshold-based workflow behaves like a practical cu
 
 ![alt text](image.png)
 ![alt text](image-1.png)
-![alt text](image-2.png)
+<img width="719" height="902" alt="image" src="https://github.com/user-attachments/assets/94fb1143-de01-4677-b5e6-a715814646eb" />
