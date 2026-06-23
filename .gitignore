@@ -16,3 +16,4 @@ models/*.mlpackage
 sharp/
 motion_blurred/
 defocused_blurred/
+models/*.mlpackage/
